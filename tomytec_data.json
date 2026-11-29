@@ -1107,7 +1107,7 @@
     "releaseDate": "2026年10月",
     "imageUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736336501&num=1",
     "productUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2136",
-    "collectionStatus": "planned"
+    "collectionStatus": "owned"
   },
   {
     "series": "Other",
@@ -12767,6 +12767,7 @@
     "releaseDate": "2027年4月",
     "imageUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339618&num=1",
     "productUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2206"
+    "collectionStatus": "planned"
   },
   {
     "series": "TLV",
